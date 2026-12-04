@@ -15,7 +15,7 @@ class Network {
 
   // HTTP requests
   static Future<String?> GET(
-    String api, [
+    String api, [ 
     Map<String, String> params = const {},
   ]) async {
     try {
